@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+vectorstore_data/
+*.pkl
+.streamlit/secrets.toml
+.ipynb_checkpoints/
