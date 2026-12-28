@@ -1,5 +1,7 @@
 # RAG Studio — Agensi-Compatible AI Agent Skill
 
+**Version:** `1.0.0` · **License:** MIT · **Agensi Review Status:** Not yet submitted
+
 A standalone, documentation-first AI agent skill package for operating, understanding, evaluating, and troubleshooting the **[RAG Studio](https://github.com/karanMandhare/rag-studio)** Streamlit application — without modifying any original project code.
 
 ---
@@ -48,10 +50,9 @@ agensi-skill/
 
 - **RAG Studio repository:** `https://github.com/karanMandhare/rag-studio` (this skill operates on that existing codebase; it does not bundle the app code).
 - **Python 3.10+** (required for both RAG Studio and `scripts/validate_skill.py`, which uses only the Python standard library).
-- **Model backend (at least one):**
-  - Google Gemini API key configured in `.env` (never committed).
-  - Local [Ollama](https://ollama.com/) server with chat and/or embedding models.
-  - HuggingFace `sentence-transformers` for local CPU embeddings.
+- **Model backends (chat LLM and embedding providers configured separately):**
+  - **Chat LLM:** Google Gemini API key configured in `.env` (never committed), or a local [Ollama](https://ollama.com/) server with a pulled chat model.
+  - **Embeddings:** Local Ollama embedding model, Google Gemini (`models/text-embedding-004`), or HuggingFace `sentence-transformers` for local embeddings only (must be paired with Gemini or Ollama for chat generation).
 
 ---
 
